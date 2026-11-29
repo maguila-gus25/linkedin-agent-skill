@@ -7,5 +7,8 @@ __pycache__/
 # dados pessoais do LinkedIn (voice, perfil, plano, log)
 /linkedin
 
+# Dados pessoais de perfil / análises (não versionar)
+analise-perfil-*.md
+
 # graphify
 graphify-out/
