@@ -5,4 +5,7 @@ __pycache__/
 *.tmp
 
 # dados pessoais do LinkedIn (voice, perfil, plano, log)
-linkedin/
+/linkedin
+
+# graphify
+graphify-out/
